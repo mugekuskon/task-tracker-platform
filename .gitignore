@@ -1,0 +1,36 @@
+## Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+## VS / VS Code
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## JetBrains
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+
+## Local-only config (recommended)
+**/appsettings.*.local.json
+**/*secrets*.json
+
+## Databases (if you ever add local sqlite)
+*.db
+*.db-shm
+*.db-wal
+
+## Test results
+TestResults/
+
+
